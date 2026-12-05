@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hzor tnayin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">jump<span>.</span></a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#">Home</a>
+      <a href="#">Man</a>
+      <a href="#">Women</a>
+      <a href="#">Kids</a>
+      <a href="#">Sales</a>
+    </nav>
+
+    <form class="search" role="search" onsubmit="return false">
+      <input type="search" placeholder="Search here..." aria-label="Search">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="10.5" cy="10.5" r="8"/><path d="M16.5 16.5L22 22"/>
+        </svg>
+      </button>
+    </form>
+  </header>
+
+  <main class="hero">
+    <section class="hero-text">
+      <h1>Nike <span>Air</span> Max</h1>
+      <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+      <a class="btn" href="#">Shop now</a>
+    </section>
+
+    <img class="hero-shoe" src="images/shoe-main.png" alt="Blue and orange Nike Air Zoom Pegasus running shoe">
+
+    <ul class="thumbs" aria-label="Other colors">
+      <li><button type="button"><img src="images/thumb-1.png" alt="Red Nike Air Max"></button></li>
+      <li><button type="button"><img src="images/thumb-2.png" alt="Blue Nike Free"></button></li>
+      <li><button type="button"><img src="images/thumb-3.png" alt="Blue Nike Pegasus"></button></li>
+    </ul>
+  </main>
+</body>
+</html>
